@@ -7,7 +7,7 @@ name = "VirtualTabletop"
 description.en = "Virtual surface in the browser on which you can play board, dice and card games"
 description.fr = "Surface virtuelle dans le navigateur sur laquelle vous pouvez jouer à des jeux de société, de dés et de cartes"
 
-version = "2026.11.17~ynh1"
+version = "2026.12.11~ynh1"
 
 maintainers = ["trendless"]
 
@@ -49,8 +49,8 @@ ram.runtime = "250M"
     [resources.sources]
 
     [resources.sources.main]
-    url = "https://github.com/ArnoldSmith86/virtualtabletop/archive/76b1d632d81d987dab0c85afe3bc25890f5e9e5b.tar.gz"
-    sha256 = "6f8bdbddb359dfcac519acaf3c79bb7d6ec0f0b0b8bcf08d0000634def02b2e3"
+    url = "https://github.com/ArnoldSmith86/virtualtabletop/archive/6642e9d762976c6473f029468428275ee3e4ca4f.tar.gz"
+    sha256 = "4e31a3fd32cd73bc3d3247aba794b036f652c884e67587111ae046d453443546"
 
     autoupdate.strategy = "latest_github_commit"
 
